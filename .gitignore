@@ -1,0 +1,6 @@
+/target
+/target/
+*.dll
+*.exe
+.DS_Store
+Thumbs.db

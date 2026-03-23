@@ -1,0 +1,11 @@
+[package]
+name = "Player"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+fltk = "1.5.22"
+gstreamer = "0.23"
+gstreamer-app = "0.23"
+gstreamer-video = "0.23"
+url = "2.5"

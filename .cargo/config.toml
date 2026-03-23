@@ -1,0 +1,5 @@
+[env]
+LIBCLANG_PATH = "C:\\Program Files\\LLVM\\bin"
+GSTREAMER_1_0_ROOT_MSVC_X86_64 = "C:\\Program Files\\gstreamer\\1.0\\msvc_x86_64"
+PKG_CONFIG_PATH = { value = "C:\\Program Files\\gstreamer\\1.0\\msvc_x86_64\\lib\\pkgconfig", force = true }
+PKG_CONFIG_LIBDIR = { value = "C:\\Program Files\\gstreamer\\1.0\\msvc_x86_64\\lib\\pkgconfig", force = true }
